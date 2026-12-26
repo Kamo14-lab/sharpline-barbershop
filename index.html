@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharpLine Barbershop | Hammanskraal</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+  body { background:#111; color:#fff; }
+  header { padding:20px 8%; display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-size:28px; font-weight:bold; }
+  .logo span { color:#d4af37; }
+  nav a { color:#fff; text-decoration:none; margin-left:20px; }
+  .hero { padding:90px 8%; text-align:center; background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600') center/cover; }
+  .hero h1 { font-size:52px; margin-bottom:15px; }
+  .hero h1 span { color:#d4af37; }
+  .hero p { font-size:19px; color:#ddd; margin-bottom:30px; }
+  .btn { display:inline-block; background:#d4af37; color:#111; padding:15px 30px; border-radius:30px; text-decoration:none; font-weight:bold; }
+  section { padding:70px 8%; text-align:center; }
+  h2 { font-size:36px; margin-bottom:35px; }
+  .cards { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; }
+  .card { background:#1d1d1d; padding:30px; width:260px; border-radius:15px; border:1px solid #333; }
+  .card h3 { margin-bottom:12px; }
+  .price { color:#d4af37; font-size:26px; font-weight:bold; margin-top:15px; }
+  .info p { color:#ddd; font-size:18px; line-height:1.8; }
+  footer { padding:25px; text-align:center; background:#000; color:#aaa; }
+  @media (max-width:700px) { .hero h1{font-size:38px;} nav{display:none;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Sharp<span>Line</span></div>
+  <nav><a href="#services">Services</a><a href="#visit">Visit Us</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Look Sharp.<br>Feel <span>Confident.</span></h1>
+  <p>Fresh fades, clean shaves and sharp cuts in Hammanskraal.</p>
+  <a class="btn" href="https://wa.me/27000000000">Book on WhatsApp</a>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card"><h3>Classic Cut</h3><p>Clean, neat and styled your way.</p><div class="price">R80</div></div>
+    <div class="card"><h3>Skin Fade</h3><p>Sharp fade with a crisp line-up.</p><div class="price">R100</div></div>
+    <div class="card"><h3>Beard Trim</h3><p>Shape, trim and hot towel finish.</p><div class="price">R50</div></div>
+  </div>
+</section>
+
+<section id="visit" class="info">
+  <h2>Visit Us</h2>
+  <p>SharpLine Barbershop<br>Hammanskraal, Gauteng<br><br>Mon - Sat: 08:00 - 18:00<br>Sunday: 09:00 - 14:00</p>
+  <br><a class="btn" href="https://wa.me/27000000000">Book Your Chair</a>
+</section>
+
+<footer>© 2026 SharpLine Barbershop. All rights reserved.</footer>
+</body>
+</html>
